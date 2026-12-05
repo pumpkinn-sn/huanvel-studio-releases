@@ -9,8 +9,8 @@
 额度实时可视 · 零后台偷跑省 Token · 双模式 `Tab` 预测 · 统一 Skills & MCP · 桌面端 + Android 远程协同
 
 [![在线下载页](https://img.shields.io/badge/在线下载页-huanvel.com%2Fdownload-e2502b?style=for-the-badge&logo=googlechrome&logoColor=white)](https://huanvel.com/download/)
-[![Windows](https://img.shields.io/badge/Windows%20桌面端-v0.1.48-2563eb?style=for-the-badge&logo=windows)](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.48)
-[![Android](https://img.shields.io/badge/Android%20手机端-v2.4.8-16a34a?style=for-the-badge&logo=android)](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/mobile-v2.4.8)
+[![Windows](https://img.shields.io/badge/Windows%20桌面端-v0.1.50-2563eb?style=for-the-badge&logo=windows)](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.50)
+[![Android](https://img.shields.io/badge/Android%20手机端-v2.5.0-16a34a?style=for-the-badge&logo=android)](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/mobile-v2.5.0)
 [![Upstream](https://img.shields.io/badge/Fork%20自-pingdotgg%2Ft3code-18181b?style=for-the-badge&logo=github)](https://github.com/pingdotgg/t3code)
 [![Huanvel](https://img.shields.io/badge/官网-huanvel.com-7c3aed?style=for-the-badge)](https://huanvel.com)
 
@@ -25,12 +25,12 @@
 
 | 平台 | 最新版本 | 推荐下载（自动分流 CDN） | GitHub Release | 更新方式 |
 | :--- | :---: | :--- | :--- | :--- |
-| **Windows 10/11 (x64)** | `v0.1.48` | [VelCode-0.1.48-x64.exe](https://huanvel.com/releases/desktop/VelCode-0.1.48-x64.exe)（484 MB） | [v0.1.48](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.48) | 客户端内置 256 KiB 合并高速差分自动更新 |
-| **Android (arm64-v8a)** | `v2.4.8` | [VelCode-2.4.8-android-arm64.apk](https://huanvel.com/releases/mobile/VelCode-2.4.8-android-arm64.apk)（95.5 MB） | [mobile-v2.4.8](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/mobile-v2.4.8) | 启动自动提醒 /「设置 → 关于 → 检查更新」 |
+| **Windows 10/11 (x64)** | `v0.1.50` | [VelCode-0.1.50-x64.exe](https://huanvel.com/releases/desktop/VelCode-0.1.50-x64.exe)（484 MB） | [v0.1.50](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.50) | 客户端内置 256 KiB 合并高速差分自动更新 |
+| **Android (arm64-v8a)** | `v2.5.0` | [VelCode-2.5.0-android-arm64.apk](https://huanvel.com/releases/mobile/VelCode-2.5.0-android-arm64.apk)（103.6 MB） | [mobile-v2.5.0](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/mobile-v2.5.0) | 启动自动提醒 /「设置 → 关于 → 检查更新」 |
 
 - **无缝升级**：覆盖安装完整保留本地项目、会话历史、登录态与全部配置，无需卸载旧版。
 - **内置引擎免装环境**：Windows 安装包内置锁定兼容版 **Claude Code / Codex / Gemini CLI**，无需预装 Node.js / npm。
-- **Android 校验**（`v2.4.8` / `versionCode=10`）：`SHA-256: 2f69c8487008a245a46ad147d9698b9e760b4858d1cf6b65d7b3e0bc613ba105`
+- **Android 校验**（`v2.5.0` / `versionCode=11`）：`SHA-256: c4231d2b5bfe5b96187c1fb4aba6299ce6543df6beffc5a9a3f0de27f426e351`
 - **自动更新清单**：`/releases/desktop/latest.yml` · `/releases/mobile/latest.json`
 
 ---
@@ -83,7 +83,7 @@
 ### 6. Android 手机端远程掌控
 - **同一 Huanvel 账号即登即连**，无需海外账号，自动发现并关联电脑工作台。
 - **同 Wi-Fi 局域网毫秒直连**，外出 4G / 5G 自动无缝切换**自建加密中继**。
-- **实时 Plan 进度、权限审批、代码 Diff 审阅**，前台保活通知让长任务状态一目了然。
+- **斜杠命令补全与触控命令面板**：输入 `/` 或全角 `／` 快速补全命令与技能，支持实时 Plan 进度、权限审批、代码 Diff 审阅、Huanvel 套餐额度实时卡片、命令/技能/MCP 总览与 App 内一键提交诊断工单。
 
 ### 7. 无感授权 & 开放兼容
 - **系统默认浏览器 PKCE 无感登录**，复用浏览器已保存的账号与密码管理器；本地 `127.0.0.1` 回环代理完成签名鉴权，密钥只存本机、界面不明文暴露。
