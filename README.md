@@ -9,7 +9,7 @@
 额度实时可视 · 零后台偷跑省 Token · 双模式 `Tab` 预测 · 统一 Skills & MCP · 桌面端 + Android 远程协同
 
 [![在线下载页](https://img.shields.io/badge/在线下载页-huanvel.com%2Fdownload-e2502b?style=for-the-badge&logo=googlechrome&logoColor=white)](https://huanvel.com/download/)
-[![Windows](https://img.shields.io/badge/Windows%20桌面端-v0.1.47-2563eb?style=for-the-badge&logo=windows)](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.47)
+[![Windows](https://img.shields.io/badge/Windows%20桌面端-v0.1.48-2563eb?style=for-the-badge&logo=windows)](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.48)
 [![Android](https://img.shields.io/badge/Android%20手机端-v2.4.8-16a34a?style=for-the-badge&logo=android)](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/mobile-v2.4.8)
 [![Upstream](https://img.shields.io/badge/Fork%20自-pingdotgg%2Ft3code-18181b?style=for-the-badge&logo=github)](https://github.com/pingdotgg/t3code)
 [![Huanvel](https://img.shields.io/badge/官网-huanvel.com-7c3aed?style=for-the-badge)](https://huanvel.com)
@@ -25,7 +25,7 @@
 
 | 平台 | 最新版本 | 推荐下载（自动分流 CDN） | GitHub Release | 更新方式 |
 | :--- | :---: | :--- | :--- | :--- |
-| **Windows 10/11 (x64)** | `v0.1.47` | [VelCode-0.1.47-x64.exe](https://huanvel.com/releases/desktop/VelCode-0.1.47-x64.exe)（484 MB） | [v0.1.47](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.47) | 客户端内置 256 KiB 合并高速差分自动更新 |
+| **Windows 10/11 (x64)** | `v0.1.48` | [VelCode-0.1.48-x64.exe](https://huanvel.com/releases/desktop/VelCode-0.1.48-x64.exe)（484 MB） | [v0.1.48](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.48) | 客户端内置 256 KiB 合并高速差分自动更新 |
 | **Android (arm64-v8a)** | `v2.4.8` | [VelCode-2.4.8-android-arm64.apk](https://huanvel.com/releases/mobile/VelCode-2.4.8-android-arm64.apk)（95.5 MB） | [mobile-v2.4.8](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/mobile-v2.4.8) | 启动自动提醒 /「设置 → 关于 → 检查更新」 |
 
 - **无缝升级**：覆盖安装完整保留本地项目、会话历史、登录态与全部配置，无需卸载旧版。
@@ -46,7 +46,7 @@
 | **输入效率** | 纯手打，中文输入法按 `Tab` 易冲突 | **双模式 `Tab` 预测 + Ghost Text 续写**（独立通道，防 IME 误抢）；Gemini 原生 **`/goal`** 长任务 |
 | **Skills 与 MCP** | 每个 CLI 各配一套，工具太多易超上限 | **统一 Skills & MCP 中心**：跨引擎自动同步、延迟加载 MCP 代理、内置浏览器 / HTML 卡片 / 设备预览 |
 | **历史迁移** | 各工具历史割裂，大文件扫描易卡死 | **Claude Code / Codex / 反重力增量同步**，百 MB 秒读，**续聊、Rewind、任意节点 Fork** |
-| **长任务稳定性** | 进程 2 分钟回收冷启动，长思考易断流，命令卡死拖垮整轮 | **15 分钟热保活、5 分钟防断流、300s 静默命令自动转后台通知、`/self-diagnose` 运行时自检** |
+| **长任务稳定性** | 进程 2 分钟回收冷启动，长思考易断流，命令卡死拖垮整轮 | **15 分钟热保活、5 分钟防断流、300s 静默命令自动转后台通知、设置内运行时诊断与一键发送工单** |
 | **多端协同** | 关窗即退，远程依赖海外账号 | **托盘常驻**；Android **局域网毫秒直连 + 自建加密中继**，实时 Plan 与权限审批 |
 
 ---
@@ -74,11 +74,11 @@
 - 百 MB 级 `.jsonl` / `.zst` 历史**流式秒读**，低内存占用。
 - 导入后可**直接续聊、Rewind 回退、在任意节点 Fork 分叉**探索不同方案。
 
-### 5. 长任务防假死 & `/self-diagnose` 运行时自检
+### 5. 长任务防假死 & 设置内运行时诊断
 - **15 分钟引擎热保活**，审完代码再发消息仍是热进程秒响应。
 - **5 分钟长思考防断流**，High / XHigh 深度思考与高峰排队不再 `fetch failed`。
 - **300s 静默命令自动转后台**，执行完毕推送通知，单条交互式命令不会拖死整轮任务。
-- **Windows 关窗最小化到系统托盘**后台常驻；内置 **`/self-diagnose`** 运行时自检与健康状态提示，问题一键定位。
+- **Windows 关窗最小化到系统托盘**后台常驻；设置页内置**运行时诊断**，发现异常可一键发送脱敏诊断工单直达研发团队。
 
 ### 6. Android 手机端远程掌控
 - **同一 Huanvel 账号即登即连**，无需海外账号，自动发现并关联电脑工作台。
