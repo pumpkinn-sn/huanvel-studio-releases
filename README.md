@@ -1,15 +1,18 @@
 <div align="center">
 
-# T3 Code · Huanvel 发行版
+<img src="https://huanvel.com/download/velcode-icon.png" width="96" height="96" alt="VelCode">
 
-**基于开源项目 [pingdotgg/t3code](https://github.com/pingdotgg/t3code) 深度定制的多模型 AI 编程工作台**  
-原生直连 **[Huanvel 中转站](https://huanvel.com)** · 一站式驱动 **Claude Code / Codex / Gemini (反重力) / Grok**  
-用量额度实时可视 · 零后台偷跑省 Token · 双模式 `Tab` 智能预测 · 跨工具历史同步 · 桌面端 + Android 远程协同
+# VelCode（Huanvel 多模型 AI 编程工作台）
 
-[![Latest Desktop](https://img.shields.io/badge/Windows%20桌面端-v0.1.30-2563eb?style=for-the-badge&logo=windows)](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.30)
-[![Latest Android](https://img.shields.io/badge/Android%20手机端-v2.4.2-16a34a?style=for-the-badge&logo=android)](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/mobile-v2.4.2)
+**原 T3 Code · Huanvel 发行版，基于开源项目 [pingdotgg/t3code](https://github.com/pingdotgg/t3code) 深度定制**  
+一站式驱动 **Claude Code / Codex (GPT) / Gemini (反重力) / Grok** · 内置多模型协作 Skill 与跨模型子智能体  
+额度实时可视 · 零后台偷跑省 Token · 双模式 `Tab` 预测 · 统一 Skills & MCP · 桌面端 + Android 远程协同
+
+[![在线下载页](https://img.shields.io/badge/在线下载页-huanvel.com%2Fdownload-e2502b?style=for-the-badge&logo=googlechrome&logoColor=white)](https://huanvel.com/download/)
+[![Windows](https://img.shields.io/badge/Windows%20桌面端-v0.1.47-2563eb?style=for-the-badge&logo=windows)](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.47)
+[![Android](https://img.shields.io/badge/Android%20手机端-v2.4.8-16a34a?style=for-the-badge&logo=android)](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/mobile-v2.4.8)
 [![Upstream](https://img.shields.io/badge/Fork%20自-pingdotgg%2Ft3code-18181b?style=for-the-badge&logo=github)](https://github.com/pingdotgg/t3code)
-[![Huanvel](https://img.shields.io/badge/中转站官网-huanvel.com-7c3aed?style=for-the-badge)](https://huanvel.com)
+[![Huanvel](https://img.shields.io/badge/官网-huanvel.com-7c3aed?style=for-the-badge)](https://huanvel.com)
 
 </div>
 
@@ -17,135 +20,84 @@
 
 ## 立即下载
 
-> **无缝升级**：覆盖安装会完整保留所有本地项目、会话历史、登录态与个性化配置，无需卸载旧版。
+> [!TIP]
+> **推荐访问在线下载页 → [huanvel.com/download](https://huanvel.com/download/)**：一键直下 Windows / Android 双端安装包，版本号与文件大小自动同步最新发布。
 
-| 平台 | 最新版本 | 推荐下载（自动分流 CDN） | GitHub Release 直链 | 更新方式 |
+| 平台 | 最新版本 | 推荐下载（自动分流 CDN） | GitHub Release | 更新方式 |
 | :--- | :---: | :--- | :--- | :--- |
-| **Windows (x64)** | `v0.1.30` | [下载安装器 (.exe)](https://huanvel.com/releases/desktop/T3-Code-0.1.30-x64.exe) | [v0.1.30 Release](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.30) | 客户端内置高速差分自动更新 |
-| **Android (arm64-v8a)** | `v2.4.2` | [下载安装包 (.apk)](https://huanvel.com/releases/mobile/T3-Code-2.4.2-android-arm64.apk) | [mobile-v2.4.2 Release](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/mobile-v2.4.2) | 启动自动提醒 /「设置 → 关于 → 检查更新」 |
+| **Windows 10/11 (x64)** | `v0.1.47` | [VelCode-0.1.47-x64.exe](https://huanvel.com/releases/desktop/VelCode-0.1.47-x64.exe)（484 MB） | [v0.1.47](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.47) | 客户端内置 256 KiB 合并高速差分自动更新 |
+| **Android (arm64-v8a)** | `v2.4.8` | [VelCode-2.4.8-android-arm64.apk](https://huanvel.com/releases/mobile/VelCode-2.4.8-android-arm64.apk)（95.5 MB） | [mobile-v2.4.8](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/mobile-v2.4.8) | 启动自动提醒 /「设置 → 关于 → 检查更新」 |
 
-- **内置引擎免装环境**：Windows 安装包已内置锁定兼容版 **Claude Code**、**Codex** 与 **gemini-cli**，无需本机预先配置 Node.js / npm。
-- **Android 校验（`v2.4.2` / `versionCode=4`）**：`SHA-256: 95a701bd0726008d02dd553cb0e8dfa69eb27bb759df47ae27edd5ed43501364`
+- **无缝升级**：覆盖安装完整保留本地项目、会话历史、登录态与全部配置，无需卸载旧版。
+- **内置引擎免装环境**：Windows 安装包内置锁定兼容版 **Claude Code / Codex / Gemini CLI**，无需预装 Node.js / npm。
+- **Android 校验**（`v2.4.8` / `versionCode=10`）：`SHA-256: 2f69c8487008a245a46ad147d9698b9e760b4858d1cf6b65d7b3e0bc613ba105`
+- **自动更新清单**：`/releases/desktop/latest.yml` · `/releases/mobile/latest.json`
 
 ---
 
-## 一眼看懂：相比原版 T3 Code / 裸跑 CLI，优化了什么？
+## 一眼看懂：相比原版 / 裸跑 CLI 优化了什么？
 
-本项目 Fork 自 **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)**，在持续跟进上游最新特性的基础上，围绕**中转站使用体验、套餐额度透明、Token 节省、日常高频交互与多端协同**做了全链路深度改造：
-
-| 高频痛点场景 | 原版 / 传统 CLI 体验 | T3 Code · Huanvel 发行版体验 |
+| 场景 | 原版 / 传统 CLI | VelCode |
 | :--- | :--- | :--- |
-| **接入与配 Key** | 需手改配置文件、环境变量或反复粘贴多平台 Key | **默认浏览器一键登录 Huanvel**，四通道自动配发凭证，套餐组 / 余额组下拉即切 |
-| **用量与额度掌控** | 本地 CLI 估算不准、看不到套餐窗口、缺 Gemini 统计 | **左下角常驻余额 + 原生 5h / 7d / 30d 真实进度条与匀速刻度 + 完整 Gemini Token/缓存/思考统计** |
-| **额度与 Token 损耗** | 注入大段冗余系统提示词、后台偷跑轮询、短暂停顿即催压缩 | **零后台隐藏调用、零包装提示词污染、60 分钟防误触压缩保护、解锁 1M 百万上下文** |
-| **提示词输入效率** | 纯手打，部分引擎无预测，中文输入法按 `Tab` 易冲突 | **AI 回复后自动预测「下一句」+ 输入实时灰色 Ghost Text 续写**（独立低延迟通道，兼容中文输入法） |
-| **模型选择与切换** | 几十个后缀模型刷屏，中途换模型容易丢文件上下文 | **按模型家族清爽聚合 + 独立推理强度档位（Low~XHigh）**；中途换引擎自动交接历史改动文件路径 |
-| **历史会话迁移** | 各工具历史割裂，大文件扫描易卡死，导入后难续聊 | **Claude Code / Codex / 反重力一键增量同步**，百 MB 秒读，支持**任意节点续聊、回退与 Fork 分叉** |
-| **连续编码流畅度** | 空闲 2 分钟回收进程反复冷启动，长思考 60s 易断流 | **CLI 15 分钟热保活秒回**、5 分钟长思考防断流、90 秒防卡死转后台通知、活跃子 Agent 自动展开 |
-| **桌面保活与手机协同** | 关窗口即退，远程连接依赖海外账号与单一中转 | **Windows 关窗最小化到系统托盘**；同 Huanvel 账号**局域网毫秒直连 + 自建加密中继**无缝切换 |
+| **接入与配 Key** | 手改配置文件、环境变量，反复粘贴多平台 Key | **默认浏览器 PKCE 一键登录**，四通道自动配发凭证，套餐组 / 余额组下拉即切；也兼容自有 Key 与官方订阅 |
+| **多模型协作** | 一个会话只能用一个模型，跨模型靠手动复制粘贴 | **内置 `multi-model-collab` Skill + 跨模型子智能体委派**：Gemini 搜研、Claude 架构审查、Codex 编码与 `gpt-image-2` 生图 |
+| **用量与额度** | 本地估算不准，看不到套餐窗口，缺 Gemini 统计 | **常驻余额 + 原生 5h / 7d / 30d 额度条与匀速线 + Gemini Token/缓存/思考明细** |
+| **Token 损耗** | 冗余包装提示词、后台轮询偷跑、短暂停顿即催压缩 | **零后台调用、零提示词污染、60 分钟防误触压缩、1M 上下文 + 单 Pass Flash 实时原生压缩** |
+| **输入效率** | 纯手打，中文输入法按 `Tab` 易冲突 | **双模式 `Tab` 预测 + Ghost Text 续写**（独立通道，防 IME 误抢）；Gemini 原生 **`/goal`** 长任务 |
+| **Skills 与 MCP** | 每个 CLI 各配一套，工具太多易超上限 | **统一 Skills & MCP 中心**：跨引擎自动同步、延迟加载 MCP 代理、内置浏览器 / HTML 卡片 / 设备预览 |
+| **历史迁移** | 各工具历史割裂，大文件扫描易卡死 | **Claude Code / Codex / 反重力增量同步**，百 MB 秒读，**续聊、Rewind、任意节点 Fork** |
+| **长任务稳定性** | 进程 2 分钟回收冷启动，长思考易断流，命令卡死拖垮整轮 | **15 分钟热保活、5 分钟防断流、300s 静默命令自动转后台通知、`/self-diagnose` 运行时自检** |
+| **多端协同** | 关窗即退，远程依赖海外账号 | **托盘常驻**；Android **局域网毫秒直连 + 自建加密中继**，实时 Plan 与权限审批 |
 
 ---
 
-## 八大核心优化详解
+## 核心优势
 
-### 1. 用量透明 & 极致省额度（每一分套餐都花在刀刃上）
+### 1. 四引擎一站式 + 内置多模型协作
+- **同窗驱动四大引擎**：Claude Code / Codex (GPT) / Gemini (反重力) / Grok，按模型家族清爽聚合 + 独立推理强度档位（Low ~ XHigh）。
+- **默认 `multi-model-collab` 多模型协作 Skill**：复杂需求自动拆分并委派给最合适的子智能体 —— **Gemini** 负责搜索研究与 1M 长上下文阅读，**Claude** 负责架构设计、文档写作与代码审查，**Codex** 负责高吞吐编码、重构、测试以及 **`gpt-image-2` 生图与改图**。
+- **跨模型无损接力**：会话中途随时切换模型，自动交接历史对话与读写过的文件路径记忆，新模型接手即可精准定位上下文。
 
-针对中转站包月/拼车套餐与按量余额计费场景，重做了完整的**可视化账单与防浪费机制**：
+### 2. 账单透明 & 极致省额度
+- **三层用量看板**：左下角常驻余额（30 秒静默同步）；原生 **5h / 7d / 30d** 真实套餐额度条，含匀速消耗参考线与重置倒计时；补齐 Gemini **未缓存输入 / 缓存命中 / 输出 / 思考** Token 明细。
+- **零后台偷跑 & 零冗余提示词**：剔除每轮注入的大段包装文本与隐藏探测请求，提升 Prompt Cache 命中率。
+- **60 分钟防误触压缩**：适配网关缓存周期，短暂离开回来不会被诱导全量 `/compact`。
+- **1M 百万上下文 + 单 Pass Flash 实时原生压缩**：大型代码库一次装下，需要压缩时单次 Flash 原生完成，快且省。
 
-- **三层实时用量看板，告别盲用**：
-  - **侧边栏常驻账户与余额**：工作台左下角实时显示登录状态与精确到美分的账户余额（`$xx.xx`，每 30 秒后台静默同步），点一下直达线路切换，无需来回翻网页后台。
-  - **原生 5 小时 / 7 天 / 30 天真实套餐额度条**：直接同步 Huanvel 服务端实时账单（自动计入赠送额度 Bonus），在客户端原生用量面板展示各通道剩余百分比、**匀速消耗参考线（Even Pace）**与精确重置倒计时；窗口到期未发请求时自动恢复 `100%` 显示，按余额计费或不限额套餐也会给出直观中文说明。
-  - **补齐 Gemini（反重力）本地 Token 明细统计**：原版「用量（Usage）」页面无法统计 `gemini-cli` 及经 Claude 通道运行的 Gemini 会话。本版新增专属转录解析与智能归类，完整统计 **未缓存输入、缓存命中（Cached）、可见输出与思考推理（Thoughts）Token**，并自动将不同推理档位归并到对应模型家族汇总；用量面板中将 Gemini 独立归类为专属蓝色标识并支持按提供商显隐筛选，不再与 Claude 混算或显示为晦涩的 `ACP Registry`。
-- **三大省额度 / 省 Token 专项调优**：
-  - **零后台偷跑调用 & 零冗余提示词包装**：彻底剔除原版每轮强行拼入的 `<t3_code_instructions>`、`<runtime_info>` 等大段包装文本与内部 MCP 注入，禁用实验性后台 `/usage` 轮询和隐藏的 1-turn `claude -p` 探测请求——**不偷跑任何后台额度，显著提升 Prompt Cache 缓存命中率，模型输出更纯粹不串味**。
-  - **60 分钟防误触压缩（拒绝无效烧 Token）**：针对网关 5 分钟缓存周期做了专门适配，将空闲恢复时的自动压缩提醒门槛提高到 **60 分钟**，看代码、喝杯水回来继续聊绝不会被诱导频繁执行全量 `/compact`。
-  - **解锁 1M 百万上下文 & 科学压缩水位线**：经 Claude 通道运行 Gemini 4 / 3.8 系列模型时自动启用 **`[1m]` 百万上下文窗口**（突破默认 200K 上限），同时为 `gemini-cli` 预设 **48% 科学压缩阈值**，兼顾大型代码库吞吐与计费效率。
+### 3. 效率倍增：双模式 `Tab` + `/goal` + 统一 Skills & MCP
+- **回合后预测下一句 + 输入中 Ghost Text 续写**，按 `Tab` 上屏；独立低延迟通道不占主力套餐并发，深度适配中文输入法不误抢 `Tab`。
+- **Gemini 原生 `/goal` 自主长任务模式**：设定目标后自主规划、持续推进直至完成。
+- **统一 Skills & MCP 管理中心**：一处配置跨引擎自动同步；延迟加载 MCP 代理，挂载大量插件也不触发工具数量上限；内置浏览器预览、HTML 交互卡片、设备预览与 Codex 图像生成编辑。
 
----
+### 4. 跨工具历史汇聚 & 任意分叉
+- 一键扫描并**增量同步**本机 **Claude Code / Codex / 反重力** 历史项目与对话，自动归并到所属 Git 仓库，不产生重复会话。
+- 百 MB 级 `.jsonl` / `.zst` 历史**流式秒读**，低内存占用。
+- 导入后可**直接续聊、Rewind 回退、在任意节点 Fork 分叉**探索不同方案。
 
-### 2. 双模式 `Tab` 意图预测与行内补全（Ghost Text）
+### 5. 长任务防假死 & `/self-diagnose` 运行时自检
+- **15 分钟引擎热保活**，审完代码再发消息仍是热进程秒响应。
+- **5 分钟长思考防断流**，High / XHigh 深度思考与高峰排队不再 `fetch failed`。
+- **300s 静默命令自动转后台**，执行完毕推送通知，单条交互式命令不会拖死整轮任务。
+- **Windows 关窗最小化到系统托盘**后台常驻；内置 **`/self-diagnose`** 运行时自检与健康状态提示，问题一键定位。
 
-不只是打字补全，而是贯穿整个对话节奏的**双阶段智能辅助**，覆盖 **Claude、Codex、Gemini** 全部会话：
+### 6. Android 手机端远程掌控
+- **同一 Huanvel 账号即登即连**，无需海外账号，自动发现并关联电脑工作台。
+- **同 Wi-Fi 局域网毫秒直连**，外出 4G / 5G 自动无缝切换**自建加密中继**。
+- **实时 Plan 进度、权限审批、代码 Diff 审阅**，前台保活通知让长任务状态一目了然。
 
-- **回合后「下一句意图预测」**：每次 AI 回复结束，自动结合最近 4 轮对话上下文预测你下一步最可能发出的指令（例如「跑一下单元测试验证」「把改动提交并推送」），输入框为空时直接浮现候选提示，按 **`Tab`** 键一键填入。
-- **输入中「实时幽灵续写（Ghost Text）」**：输入提示词时，光标后实时流式浮现灰色后半句补全建议，按 **`Tab`** 瞬间补齐整句。
-- **独立低延迟通道，不占主力套餐并发**：预测请求自动优先调度轻量高速通道（低推理档快速模型 + Grok 兜底）并内置 120 秒 LRU 缓存，**绝不抢占 Claude / Gemini 拼车套餐的并发槽位**。
-- **中文输入法（IME）专项防误触**：深度适配拼音/五笔等中文组合输入态——选词上屏过程中绝不误抢 `Tab` 键，切换会话线程时自动清理残留预测；任何时候按 **`Esc`** 可一键关闭当前预测，不干扰正常输入与历史上下翻找。
-
----
-
-### 3. 原生直连 Huanvel 中转站 & 四大模型通道一键切换
-
-- **系统默认浏览器无感授权**：Windows 桌面端与 Android 手机端点击登录均直接拉起**系统默认独立浏览器**（而非空白内置小窗），直接复用浏览器保存的账号密码、Cookie 与密码管理器；基于 PKCE 安全回调，等待授权期间支持随时「取消」或「重新打开」，手机切后台再回来也能自动完成登录。
-- **四大通道动态目录与分组自由切**：登录后自动同步你账号下 **Claude（Opus 5.5 / Sonnet 4.6 / Haiku 4.5）、GPT / Codex（GPT-6.2 / 6.1 系列）、Gemini（Gemini 4 Neon / Carbon / Hydrogen / Argon / 3.8 Flash）、Grok 4.7** 的真实可用模型目录；每个通道可独立下拉选择走 **套餐分组** 或 **按量余额分组**。
-- **单飞（Singleflight）无感续期 & 本地回环签名代理**：内置 `127.0.0.1` 安全回环代理自动完成请求签名与鉴权，密钥安全保存在本机且不在界面明文暴露；多通道并发请求时共享单次 Token 刷新，彻底杜绝并发刷新导致的误掉线；退出登录自动吊销通道凭证。
-- **内置快捷网关控制台 & 兼容自有 Key**：右下角内置 **Huanvel Studio 控制台**，既支持查看设备验签状态与**四模型一键直连快测**，也支持高级用户按通道单独填入自定义网关或官方/第三方 API Key，完全不绑定单一服务。
-
----
-
-### 4. 日常高频使用层面的交互打磨
-
-- **15 分钟引擎热保活，告别反复冷启动**：将底层 CLI 会话空闲存活时间从原版的 2 分钟大幅延长至 **15 分钟**（无原生恢复引擎延长至 30 分钟）。平时审阅代码改动、查文档后再发下一句话，**直接热进程秒级响应**，不再频繁经历重新拉起 CLI 的等待。
-- **模型家族清爽聚合 + 独立推理强度（Reasoning Effort）**：告别几十个 `-low / -medium / -high / -xhigh` 后缀模型刷屏！自动聚合为清爽的模型家族（如 `Gemini 4 Neon`、`Gemini 4 Carbon`），并在输入栏提供独立的 **`Low / Medium / High / Extra High`** 推理档位切换器（默认优选 `Medium` 兼顾响应速度与思考深度）。
-- **跨模型无损接力（带文件路径记忆的 Context Handoff）**：支持在同一个会话中途随时切换不同厂商模型（例如先用 Claude / Gemini 规划重构方案，再切 Codex 落地改代码）。交接时不仅同步对话记录，还会**自动提取历史文件搜索结果（`file_search`）与工具读写过的文件路径轨迹**，新模型接手立刻精准定位上下文文件。
-- **思考块渲染修复 & 母语自动跟随**：修复 Gemini 思考摘要偶发 `****` 格式异常问题；默认注入自然的语言跟随指令，中文提问稳定以中文回复。
-- **防误切保护 & 真实品牌报错归属**：同一会话内避免不兼容思考签名的误切并给出清晰中文指引；经 Claude 通道运行 Gemini 时，限流、上下文满与自动重试提示自动准确标识为 `Gemini`，不再误报 `Claude`。
-- **开箱免打扰 & 零冗余遥测**：内置引擎预配置工作区自动信任并禁用上游 Clearcut 遥测、GPU 探测与 CLI 更新弹窗，减少启动卡顿与无效弹窗干扰。
-
----
-
-### 5. 跨工具会话历史全量同步、续聊与分叉（Fork）
-
-把散落在不同工具里的历史记录真正变成可继续工作的「活资产」：
-
-- **三端历史一站汇聚**：一键扫描并导入本机 **Claude Code、Codex、反重力（Antigravity）** 的历史项目与对话记录，引导页实时展示项目级导入进度（`正在导入 x/y：项目名`）。
-- **智能项目归并 & 增量追平不刷屏**：自动将子目录工作区归并到所属 Git 仓库，将无固定目录的反重力对话归档至专属「反重力」项目；后续在外部 CLI 继续聊出的新消息支持**一键增量同步**，不会生成重复会话，已在客户端续聊过的线程也不会误报「无法导入」；启动时自动自愈默认 Gemini 实例配置，旧版导入的 Gemini 会话自动平滑迁移并去重外部副本。
-- **导入会话支持直接续聊、回退（Rewind）与分叉（Fork）**：导入的历史对话不再只能干看——可以直接在末尾继续提问，也可以在时间线任意一轮对话处一键 **Fork 分叉**出新线程探索不同实现方案；中途点击取消（Cancel）严密保护已有历史记录不被清空。
-- **百 MB 超长会话秒级解析**：针对上百 MB 的 `.jsonl` 与 `.zst`（zstd）压缩历史采用头尾窗口化流式读取，极低内存开销，几千条老记录也能快速扫完。
-
----
-
-### 6. 长任务防假死、多目录协同、MCP 与多 Agent 可视化
-
-- **5 分钟长思考防断流**：将 Gemini 请求头等待超时从默认 60 秒提升至 **300 秒（5 分钟）**，彻底解决开启 `High` / `XHigh` 深度思考或高峰排队时半途报 `fetch failed` 断流的问题。
-- **90 秒静默防卡死 & 后台完成提醒**：终端命令无输出卡住达 90 秒自动防堵，转入后台运行的任务执行完毕自动推送通知，防止单条交互式命令拖死整轮 Agent 执行。
-- **多目录跨仓协同**：自动向 `gemini-cli` 去重透传外部附加目录（`--include-directories`），前后端分离或多仓库联调时无需来回切项目即可跨目录读写。
-- **HTTP MCP & 延迟加载代理（Deferred MCP Proxy）**：完整支持 HTTP MCP 服务与按需延迟暴露工具代理，挂载大量 MCP 插件也不会触发模型单次工具数量上限。
-- **活跃子 Agent（Subagent）自动展开**：复杂任务派生多个子智能体并行工作时，正在执行的子 Agent 卡片自动展开显示实时步骤与状态，无需逐个手动点开查看。
-
----
-
-### 7. Android 手机端远程掌控（局域网优先 + 自托管加密中继）
-
-- **同一 Huanvel 账号即登即连**：无需注册海外 Clerk 账号，桌面端与 Android 手机端登录同一个 Huanvel 账号即可自动发现并关联你的电脑工作台（支持多设备管理与权限审批）。
-- **LAN-first 智能双通道自动切换**：
-  - **同局域网毫秒级直连**：手机与电脑在同一 Wi-Fi / 局域网时自动优先直连，流式输出与终端回显几乎零延迟；
-  - **外出移动网络自动走加密中继**：离开工位切到 4G / 5G 时，自动无缝切换至自建 `relay.huanvel.com` 加密中继，出门在外也能随时查看长任务进度、审批命令权限、审阅代码 Diff 或下发新需求。
-
----
-
-### 8. 桌面与移动端贴心细节、高速更新与稳定性加固
-
-- **Windows 关闭最小化到系统托盘**：点击右上角关闭按钮自动收起到右下角系统托盘后台保活（长任务继续跑、手机远程连接不断线）；单击/双击托盘图标秒呼出主窗口，托盘右键菜单可随时彻底退出。
-- **256 KiB 碎片合并高速差分更新**：针对 GitHub Releases CDN 单 Range 特性深度优化 `electron-updater` 差分下载器，将数百次零碎区间请求智能合并为少数几次连续传输，桌面端日常自动更新速度大幅提升。
-- **Android 应用内轻量更新**：启动自动静默检测新版并支持「暂不更新」免打扰记忆，也可随时在「设置 → 关于 → 检查更新」一键拉起浏览器覆盖升级。
-- **全界面中文化与关键崩溃修复**：完成欢迎引导、账号套餐、用量提示、Huanvel 远程连接与托盘菜单等全链路中文适配；彻底修复 Windows 特定环境 `dbghelp.dll` 启动死锁卡封面、Android 启动卡图标等疑难问题；内置严格脱敏的客户端错误遥测（自动剥离 Token / API Key / 用户名路径，**绝不收集任何源码与对话正文**），助力问题快速定位修复。
+### 7. 无感授权 & 开放兼容
+- **系统默认浏览器 PKCE 无感登录**，复用浏览器已保存的账号与密码管理器；本地 `127.0.0.1` 回环代理完成签名鉴权，密钥只存本机、界面不明文暴露。
+- **按通道自由切换套餐分组 / 按量余额分组**；同时完全兼容**自有 API Key 与官方订阅**，不绑定单一服务。
 
 ---
 
 ## 3 步快速上手
 
-1. **安装并打开客户端**：下载上方 Windows `.exe` 安装器双击安装（内置三大引擎，装完即用）。
-2. **登录 Huanvel 账号**：进入左下角 **「登录」**（或「设置 → 账号」），在弹出的系统默认浏览器中完成 [huanvel.com](https://huanvel.com) 授权，按需为各通道选择**套餐分组**或**余额分组**即可开始编码。
-3. **（推荐）同步历史 & 连接手机**：
-   - 在欢迎页或「设置 → 账号 → 导入会话」中勾选本机项目，一键把 Claude Code / Codex / 反重力历史对话搬进来接着聊。
-   - 手机安装上方 Android `.apk` 并登录同一 Huanvel 账号，即可随时随地远程掌控电脑上的编程任务。
+1. **下载安装**：访问 [huanvel.com/download](https://huanvel.com/download/) 或使用上方直链，双击 `.exe` 安装（内置三大引擎，装完即用）。
+2. **登录 Huanvel**：点击左下角「登录」，在系统默认浏览器中完成授权，按需为各通道选择套餐分组或余额分组。
+3. **同步历史 & 连接手机**：在欢迎页或「设置 → 账号 → 导入会话」一键导入本机历史；手机安装 `.apk` 并登录同一账号即可远程掌控。
 
-### 日常高效使用小贴士
-- **善用 `Tab` 键**：AI 刚回复完别急着打字，看看输入框是不是已经猜中了你想说的下一句，按 `Tab` 直接上屏；打字途中出现灰色续写同样按 `Tab` 一键补完。
-- **多模型接力干活**：遇到复杂架构可以先选擅长深度推理的模型（如 `Claude Opus` / `Gemini 4 High`）讨论方案，定稿后**不用新建会话**，直接在模型选择器切到 `Codex` 让它照着上下文和文件路径轨迹极速改代码。
-- **随时掌握额度节奏**：左下角一眼看余额，点击侧边栏「用量」可查看各套餐 **5 小时 / 7 天额度条**上的匀速刻度线，合理分配重度任务。
-- **关窗不掉线**：长任务跑起来后可以直接点右上角 `×` 收进系统托盘，拿起手机出门也能接着看进度和批权限。
+> **小贴士**：复杂任务直接描述完整需求，交给内置多模型协作自动分工；AI 回复后先看看输入框，猜中下一句就按 `Tab`；长任务跑起来可点 `×` 收进托盘，拿手机出门继续批权限。
 
 ---
 
@@ -154,27 +106,27 @@
 <details>
 <summary><b>Windows 首次安装提示 SmartScreen「Windows 已保护你的电脑」？</b></summary>
 
-当前安装包暂未购买商业 EV 代码签名证书，首次运行时 Windows Defender SmartScreen 可能会弹出拦截提示。点击弹窗中的 **「更多信息」→「仍要运行」** 即可正常完成安装。所有安装包均直接由本仓库 GitHub Releases 分发，可随时核对 Release 页面附带的 `latest.yml` 哈希校验值。
+安装包暂未使用商业 EV 代码签名证书，首次运行可能被 SmartScreen 拦截。点击 **「更多信息」→「仍要运行」** 即可。所有安装包均由本仓库 GitHub Releases 分发，可核对 Release 附带的 `latest.yml` 校验值。
 
 </details>
 
 <details>
-<summary><b>升级新版本会丢失本地项目、会话历史或登录状态吗？</b></summary>
+<summary><b>升级会丢失本地项目、会话历史或登录状态吗？</b></summary>
 
-不会。桌面端无论是内置差分自动更新还是手动下载 `.exe` 覆盖安装，Android 端覆盖安装（统一 `CN=Huanvel Studio` 签名），均会完整保留本地 SQLite 数据库、导入历史、账号登录态与全部自定义配置。
+不会。桌面端差分自动更新或手动覆盖安装 `.exe`、Android 覆盖安装 `.apk`（统一 `CN=Huanvel Studio` 签名），都会完整保留本地数据库、导入历史、登录态与全部配置。
 
 </details>
 
 <details>
-<summary><b>一定要用 Huanvel 中转站吗？可以用自己的官方订阅或第三方 API Key 吗？</b></summary>
+<summary><b>必须使用 Huanvel 吗？可以用自己的 API Key 或官方订阅吗？</b></summary>
 
-完全不强制。登录 Huanvel 账号可享受免手配 Key、多模型拼车套餐与实时额度面板；你也可以随时在「设置 → 智能体」或右下角「Huanvel Studio 控制台」中接入自己的官方 CLI 登录态、自有 API Key 或其他兼容网关。
+不强制。登录 Huanvel 可免手配 Key，享受拼车套餐与实时额度面板；也可以在设置中按通道接入自有 API Key、官方 CLI 订阅登录态或其他兼容网关。
 
 </details>
 
 ---
 
-## 致谢
+## 致谢与反馈
 
-- 上游开源项目：**[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** — 本发行版基于 T3 Code 构建并持续同步上游更新，衷心感谢上游团队与社区贡献者的卓越工作。
-- 本仓库用于发布 **T3 Code · Huanvel 发行版** 的桌面端与移动端安装包及自动更新清单；如在使用中遇到问题或有功能建议，欢迎提交 [Issues](https://github.com/pumpkinn-sn/huanvel-studio-releases/issues) 或访问 **[huanvel.com](https://huanvel.com)**。
+- 上游开源项目：**[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** —— VelCode 基于其构建并持续同步上游更新，感谢上游团队与社区贡献者。
+- 本仓库用于发布 **VelCode** 桌面端与移动端安装包及自动更新清单。问题与建议欢迎提交 [Issues](https://github.com/pumpkinn-sn/huanvel-studio-releases/issues)，或访问 **[huanvel.com](https://huanvel.com)** · **[在线下载页](https://huanvel.com/download/)**。
