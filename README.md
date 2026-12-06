@@ -24,6 +24,8 @@
 
 ## 界面实拍
 
+### Windows 桌面端（v0.1.50）
+
 <table>
   <tr>
     <td width="50%">
@@ -39,6 +41,29 @@
     <td colspan="2" align="center">
       <img src="https://huanvel.com/download/screenshots/velcode-tools-mcp.webp" width="680" alt="统一 Skills 与 MCP 中心">
       <br><sub><b>统一 Skills &amp; MCP 中心</b>：一处配置跨引擎同步，内置延迟加载代理与一键连通测试</sub>
+    </td>
+  </tr>
+</table>
+
+### Android 手机端（v2.5.0）
+
+<table>
+  <tr>
+    <td width="25%" align="center">
+      <img src="https://huanvel.com/download/screenshots/velcode-mobile-home.webp" alt="Android 多端会话总览与局域网直连">
+      <br><sub><b>多端会话 · 局域网直连</b><br>同步四引擎进度与 Diff</sub>
+    </td>
+    <td width="25%" align="center">
+      <img src="https://huanvel.com/download/screenshots/velcode-mobile-chat-commands.webp" alt="Android 斜杠命令补全与远程权限审批">
+      <br><sub><b>斜杠命令 · 远程审批</b><br>Plan 进度 + 全角 <code>／</code> 补全</sub>
+    </td>
+    <td width="25%" align="center">
+      <img src="https://huanvel.com/download/screenshots/velcode-mobile-quota.webp" alt="Android Huanvel 实时套餐额度卡片与加密中继">
+      <br><sub><b>实时额度 · 加密中继</b><br>5h/7d 卡片 + 关联主机</sub>
+    </td>
+    <td width="25%" align="center">
+      <img src="https://huanvel.com/download/screenshots/velcode-mobile-tools.webp" alt="Android 命令、技能与 MCP 总览">
+      <br><sub><b>命令、技能 &amp; MCP</b><br>桌面配置自动同步</sub>
     </td>
   </tr>
 </table>
