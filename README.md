@@ -6,7 +6,7 @@
 
 **原 T3 Code · Huanvel 发行版，基于开源项目 [pingdotgg/t3code](https://github.com/pingdotgg/t3code) 深度定制**  
 一站式驱动 **Claude Code / Codex (GPT) / Gemini (反重力) / Grok** · 内置多模型协作 Skill 与跨模型子智能体  
-额度实时可视 · 零后台偷跑省 Token · 双模式 `Tab` 预测 · 统一 Skills & MCP · 桌面端 + Android 远程协同
+额度实时可视 · 双模式 `Tab` 预测 · 统一 Skills & MCP · 桌面端 + Android 远程协同
 
 [![在线下载页](https://img.shields.io/badge/在线下载页-huanvel.com%2Fdownload-e2502b?style=for-the-badge&logo=googlechrome&logoColor=white)](https://huanvel.com/download/)
 [![Windows](https://img.shields.io/badge/Windows%20桌面端-v0.1.53-2563eb?style=for-the-badge&logo=windows)](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.53)
@@ -95,7 +95,7 @@
 | **接入与配 Key** | 手改配置文件、环境变量，反复粘贴多平台 Key | **默认浏览器 PKCE 一键登录**，四通道自动配发凭证，套餐组 / 余额组下拉即切；也兼容自有 Key 与官方订阅 |
 | **多模型协作** | 一个会话只能用一个模型，跨模型靠手动复制粘贴 | **内置 `multi-model-collab` Skill + 跨模型子智能体委派**：Gemini 搜研、Claude 架构审查、Codex 编码与 `gpt-image-2` 生图 |
 | **用量与额度** | 本地估算不准，看不到套餐窗口，缺 Gemini 统计 | **常驻余额 + 原生 5h / 7d / 30d 额度条与匀速线 + Gemini Token/缓存/思考明细** |
-| **Token 损耗** | 冗余包装提示词、后台轮询偷跑、短暂停顿即催压缩 | **零后台调用、零提示词污染、60 分钟防误触压缩、1M 上下文 + 单 Pass Flash 实时原生压缩** |
+| **Token 损耗** | 冗余包装提示词、后台轮询偷跑、短暂停顿即催压缩 | **零提示词污染、60 分钟防误触压缩、1M 上下文 + 单 Pass Flash 实时原生压缩** |
 | **输入效率** | 纯手打，中文输入法按 `Tab` 易冲突 | **双模式 `Tab` 预测 + Ghost Text 续写**（独立通道，防 IME 误抢）；Gemini 原生 **`/goal`** 长任务 |
 | **Skills 与 MCP** | 每个 CLI 各配一套，工具太多易超上限 | **统一 Skills & MCP 中心**：跨引擎自动同步、延迟加载 MCP 代理、内置浏览器 / HTML 卡片 / 设备预览 |
 | **历史迁移** | 各工具历史割裂，大文件扫描易卡死 | **Claude Code / Codex / 反重力增量同步**，百 MB 秒读，**续聊、Rewind、任意节点 Fork** |
@@ -113,12 +113,12 @@
 
 ### 2. 账单透明 & 极致省额度
 - **三层用量看板**：左下角常驻余额（30 秒静默同步）；原生 **5h / 7d / 30d** 真实套餐额度条，含匀速消耗参考线与重置倒计时；补齐 Gemini **未缓存输入 / 缓存命中 / 输出 / 思考** Token 明细。
-- **零后台偷跑 & 零冗余提示词**：剔除每轮注入的大段包装文本与隐藏探测请求，提升 Prompt Cache 命中率。
+- **零冗余提示词**：剔除每轮注入的大段包装文本，提升 Prompt Cache 命中率。
 - **60 分钟防误触压缩**：适配网关缓存周期，短暂离开回来不会被诱导全量 `/compact`。
 - **1M 百万上下文 + 单 Pass Flash 实时原生压缩**：大型代码库一次装下，需要压缩时单次 Flash 原生完成，快且省。
 
 ### 3. 效率倍增：双模式 `Tab` + `/goal` + 统一 Skills & MCP
-- **回合后预测下一句 + 输入中 Ghost Text 续写**，按 `Tab` 上屏；独立低延迟通道不占主力套餐并发，深度适配中文输入法不误抢 `Tab`。
+- **回合后预测下一句 + 输入中 Ghost Text 续写**，按 `Tab` 上屏；可在设置中关闭（预测请求会消耗少量额度），深度适配中文输入法不误抢 `Tab`。
 - **Gemini 原生 `/goal` 自主长任务模式**：设定目标后自主规划、持续推进直至完成。
 - **统一 Skills & MCP 管理中心**：一处配置跨引擎自动同步；延迟加载 MCP 代理，挂载大量插件也不触发工具数量上限；内置浏览器预览、HTML 交互卡片、设备预览与 Codex 图像生成编辑。
 
