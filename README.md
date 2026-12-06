@@ -14,7 +14,34 @@
 [![Upstream](https://img.shields.io/badge/Fork%20自-pingdotgg%2Ft3code-18181b?style=for-the-badge&logo=github)](https://github.com/pingdotgg/t3code)
 [![Huanvel](https://img.shields.io/badge/官网-huanvel.com-7c3aed?style=for-the-badge)](https://huanvel.com)
 
+<br><br>
+
+<img src="https://huanvel.com/download/screenshots/velcode-workbench.webp" width="920" alt="VelCode 四引擎一站式 AI 编程工作台实拍截图">
+
 </div>
+
+---
+
+## 界面实拍
+
+<table>
+  <tr>
+    <td width="50%">
+      <img src="https://huanvel.com/download/screenshots/velcode-huanvel-account.webp" alt="Huanvel 免配 Key 与四通道套餐切换">
+      <br><sub><b>免配 Key · 四通道套餐切换</b>：PKCE 一键登录，拼车套餐与余额下拉即切，实时展示 5h/7d 用量与到期日</sub>
+    </td>
+    <td width="50%">
+      <img src="https://huanvel.com/download/screenshots/velcode-usage-quota.webp" alt="5h 与 7d 实时套餐额度看板">
+      <br><sub><b>原生 5h / 7d 额度看板</b>：Claude / Codex / Gemini 剩余比例、重置倒计时与匀速参考线一目了然</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://huanvel.com/download/screenshots/velcode-tools-mcp.webp" width="680" alt="统一 Skills 与 MCP 中心">
+      <br><sub><b>统一 Skills &amp; MCP 中心</b>：一处配置跨引擎同步，内置延迟加载代理与一键连通测试</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
