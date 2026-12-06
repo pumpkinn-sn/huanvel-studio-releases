@@ -73,9 +73,10 @@
 ## 立即下载
 
 > [!TIP]
-> **推荐访问在线下载页 → [huanvel.com/download](https://huanvel.com/download/)**：一键直下 Windows / Android 双端安装包，版本号与文件大小自动同步最新发布。
+> **推荐访问在线下载页 → [huanvel.com/download](https://huanvel.com/download/)**：一键下载 Windows / Android 双端安装包，版本号与文件大小自动同步最新发布。  
+> **网络提示**：安装包通过 GitHub Releases 分发，**GitHub 下载需要挂代理**（国内直连可能较慢或无法打开）。
 
-| 平台 | 最新版本 | 推荐下载（自动分流 CDN） | GitHub Release | 更新方式 |
+| 平台 | 最新版本 | 直链下载（跳转 GitHub） | GitHub Release | 更新方式 |
 | :--- | :---: | :--- | :--- | :--- |
 | **Windows 10/11 (x64)** | `v0.1.53` | [VelCode-0.1.53-x64.exe](https://huanvel.com/releases/desktop/VelCode-0.1.53-x64.exe)（484 MB） | [v0.1.53](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.53) | 客户端内置 256 KiB 合并高速差分自动更新 |
 | **Android (arm64-v8a)** | `v2.5.0` | [VelCode-2.5.0-android-arm64.apk](https://huanvel.com/releases/mobile/VelCode-2.5.0-android-arm64.apk)（103.6 MB） | [mobile-v2.5.0](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/mobile-v2.5.0) | 启动自动提醒 /「设置 → 关于 → 检查更新」 |
