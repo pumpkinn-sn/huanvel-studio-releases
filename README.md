@@ -9,7 +9,7 @@
 额度实时可视 · 零后台偷跑省 Token · 双模式 `Tab` 预测 · 统一 Skills & MCP · 桌面端 + Android 远程协同
 
 [![在线下载页](https://img.shields.io/badge/在线下载页-huanvel.com%2Fdownload-e2502b?style=for-the-badge&logo=googlechrome&logoColor=white)](https://huanvel.com/download/)
-[![Windows](https://img.shields.io/badge/Windows%20桌面端-v0.1.50-2563eb?style=for-the-badge&logo=windows)](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.50)
+[![Windows](https://img.shields.io/badge/Windows%20桌面端-v0.1.52-2563eb?style=for-the-badge&logo=windows)](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.52)
 [![Android](https://img.shields.io/badge/Android%20手机端-v2.5.0-16a34a?style=for-the-badge&logo=android)](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/mobile-v2.5.0)
 [![Upstream](https://img.shields.io/badge/Fork%20自-pingdotgg%2Ft3code-18181b?style=for-the-badge&logo=github)](https://github.com/pingdotgg/t3code)
 [![Huanvel](https://img.shields.io/badge/官网-huanvel.com-7c3aed?style=for-the-badge)](https://huanvel.com)
@@ -24,7 +24,7 @@
 
 ## 界面实拍
 
-### Windows 桌面端（v0.1.50）
+### Windows 桌面端（v0.1.52）
 
 <table>
   <tr>
@@ -77,7 +77,7 @@
 
 | 平台 | 最新版本 | 推荐下载（自动分流 CDN） | GitHub Release | 更新方式 |
 | :--- | :---: | :--- | :--- | :--- |
-| **Windows 10/11 (x64)** | `v0.1.50` | [VelCode-0.1.50-x64.exe](https://huanvel.com/releases/desktop/VelCode-0.1.50-x64.exe)（484 MB） | [v0.1.50](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.50) | 客户端内置 256 KiB 合并高速差分自动更新 |
+| **Windows 10/11 (x64)** | `v0.1.52` | [VelCode-0.1.52-x64.exe](https://huanvel.com/releases/desktop/VelCode-0.1.52-x64.exe)（484 MB） | [v0.1.52](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.52) | 客户端内置 256 KiB 合并高速差分自动更新 |
 | **Android (arm64-v8a)** | `v2.5.0` | [VelCode-2.5.0-android-arm64.apk](https://huanvel.com/releases/mobile/VelCode-2.5.0-android-arm64.apk)（103.6 MB） | [mobile-v2.5.0](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/mobile-v2.5.0) | 启动自动提醒 /「设置 → 关于 → 检查更新」 |
 
 - **无缝升级**：覆盖安装完整保留本地项目、会话历史、登录态与全部配置，无需卸载旧版。
