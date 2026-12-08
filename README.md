@@ -82,12 +82,12 @@
 | **macOS (Apple Silicon M1–M4)** | `v0.1.57` | [VelCode-0.1.57-arm64.dmg](https://huanvel.com/releases/desktop/VelCode-0.1.57-arm64.dmg)（553 MB） | [v0.1.57](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.57) | 客户端内置 SHA-512 校验差分自动更新 |
 | **macOS (Intel x64)** | `v0.1.57` | [VelCode-0.1.57-x64.dmg](https://huanvel.com/releases/desktop/VelCode-0.1.57-x64.dmg)（579 MB） | [v0.1.57](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.57) | 客户端内置 SHA-512 校验差分自动更新 |
 | **Windows 10/11 (x64)** | `v0.1.58` | [VelCode-0.1.58-x64.exe](https://huanvel.com/releases/desktop/VelCode-0.1.58-x64.exe)（484 MB） | [v0.1.58](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.58) | 客户端内置 256 KiB 合并高速差分自动更新 |
-| **Android (arm64-v8a)** | `v2.5.2` | [VelCode-2.5.2-android-arm64.apk](https://huanvel.com/releases/mobile/VelCode-2.5.2-android-arm64.apk)（103.7 MB） | [mobile-v2.5.2](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/mobile-v2.5.2) | 启动自动提醒 /「设置 → 关于 → 检查更新」 |
+| **Android (arm64-v8a)** | `v2.5.2` | [VelCode-2.5.2-android-arm64.apk](https://huanvel.com/releases/mobile/VelCode-2.5.2-android-arm64.apk)（104.0 MB） | [mobile-v2.5.2](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/mobile-v2.5.2) | 启动自动提醒 /「设置 → 关于 → 检查更新」 |
 
 - **无缝升级**：覆盖安装完整保留本地项目、会话历史、登录态与全部配置，无需卸载旧版。
 - **内置引擎免装环境**：macOS 与 Windows 安装包均已内置锁定兼容版 **Claude Code / Codex / Gemini CLI**，无需预装 Node.js / npm。
 - **macOS 首次打开提示**：将 `VelCode.app` 拖入「应用程序」后，若系统提示「已损坏」或「无法验证开发者」，在终端执行一次 `xattr -cr /Applications/VelCode.app` 即可正常打开（后续应用内自动更新会自动清除隔离属性）。
-- **Android 校验**（`v2.5.2` / `versionCode=13`）：`SHA-256: ce711d4271c306edf9b7c21d462f7a89c4e7316e04fc6e2dee1c27357b0eb453`
+- **Android 校验**（`v2.5.2` / `versionCode=13`）：`SHA-256: 202a6185259f171e8694d0d59900e13fb4243df8a23ca9de9a14b963b9c63530`
 - **自动更新清单**：`/releases/desktop/latest-mac.yml` · `/releases/desktop/latest.yml` · `/releases/mobile/latest.json`
 
 ---
