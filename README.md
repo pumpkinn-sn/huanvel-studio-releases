@@ -9,9 +9,9 @@
 额度实时可视 · 双模式 `Tab` 预测 · 统一 Skills & MCP · 桌面端 + Android 远程协同
 
 [![在线下载页](https://img.shields.io/badge/在线下载页-huanvel.com%2Fdownload-e2502b?style=for-the-badge&logo=googlechrome&logoColor=white)](https://huanvel.com/download/)
-[![macOS](https://img.shields.io/badge/macOS%20桌面端-v0.1.57-18181b?style=for-the-badge&logo=apple)](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.57)
-[![Windows](https://img.shields.io/badge/Windows%20桌面端-v0.1.58-2563eb?style=for-the-badge&logo=windows)](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.58)
-[![Android](https://img.shields.io/badge/Android%20手机端-v2.5.2-16a34a?style=for-the-badge&logo=android)](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/mobile-v2.5.2)
+[![macOS](https://img.shields.io/badge/macOS%20桌面端-v0.1.63-18181b?style=for-the-badge&logo=apple)](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.63)
+[![Windows](https://img.shields.io/badge/Windows%20桌面端-v0.1.63-2563eb?style=for-the-badge&logo=windows)](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.63)
+[![Android](https://img.shields.io/badge/Android%20手机端-v2.5.3-16a34a?style=for-the-badge&logo=android)](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/mobile-v2.5.3)
 [![Upstream](https://img.shields.io/badge/Fork%20自-pingdotgg%2Ft3code-18181b?style=for-the-badge&logo=github)](https://github.com/pingdotgg/t3code)
 [![Huanvel](https://img.shields.io/badge/官网-huanvel.com-7c3aed?style=for-the-badge)](https://huanvel.com)
 
@@ -25,7 +25,7 @@
 
 ## 界面实拍
 
-### 桌面端（Windows v0.1.58 & macOS v0.1.57）
+### 桌面端（Windows & macOS v0.1.63）
 
 <table>
   <tr>
@@ -46,7 +46,7 @@
   </tr>
 </table>
 
-### Android 手机端（v2.5.2）
+### Android 手机端（v2.5.3）
 
 <table>
   <tr>
@@ -79,15 +79,15 @@
 
 | 平台 | 最新版本 | 直链下载（跳转 GitHub） | GitHub Release | 更新方式 |
 | :--- | :---: | :--- | :--- | :--- |
-| **macOS (Apple Silicon M1–M4)** | `v0.1.57` | [VelCode-0.1.57-arm64.dmg](https://huanvel.com/releases/desktop/VelCode-0.1.57-arm64.dmg)（553 MB） | [v0.1.57](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.57) | 客户端内置 SHA-512 校验差分自动更新 |
-| **macOS (Intel x64)** | `v0.1.57` | [VelCode-0.1.57-x64.dmg](https://huanvel.com/releases/desktop/VelCode-0.1.57-x64.dmg)（579 MB） | [v0.1.57](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.57) | 客户端内置 SHA-512 校验差分自动更新 |
-| **Windows 10/11 (x64)** | `v0.1.58` | [VelCode-0.1.58-x64.exe](https://huanvel.com/releases/desktop/VelCode-0.1.58-x64.exe)（484 MB） | [v0.1.58](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.58) | 客户端内置 256 KiB 合并高速差分自动更新 |
-| **Android (arm64-v8a)** | `v2.5.2` | [VelCode-2.5.2-android-arm64.apk](https://huanvel.com/releases/mobile/VelCode-2.5.2-android-arm64.apk)（104.0 MB） | [mobile-v2.5.2](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/mobile-v2.5.2) | 启动自动提醒 /「设置 → 关于 → 检查更新」 |
+| **macOS (Apple Silicon M1–M4)** | `v0.1.63` | [VelCode-0.1.63-arm64.dmg](https://huanvel.com/releases/desktop/VelCode-0.1.63-arm64.dmg)（554 MB） | [v0.1.63](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.63) | 客户端内置 SHA-512 校验差分自动更新 |
+| **macOS (Intel x64)** | `v0.1.63` | [VelCode-0.1.63-x64.dmg](https://huanvel.com/releases/desktop/VelCode-0.1.63-x64.dmg)（579 MB） | [v0.1.63](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.63) | 客户端内置 SHA-512 校验差分自动更新 |
+| **Windows 10/11 (x64)** | `v0.1.63` | [VelCode-0.1.63-x64.exe](https://huanvel.com/releases/desktop/VelCode-0.1.63-x64.exe)（484 MB） | [v0.1.63](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.63) | 客户端内置 256 KiB 合并高速差分自动更新 |
+| **Android (arm64-v8a)** | `v2.5.3` | [VelCode-2.5.3-android-arm64.apk](https://huanvel.com/releases/mobile/VelCode-2.5.3-android-arm64.apk)（97.3 MB） | [mobile-v2.5.3](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/mobile-v2.5.3) | 启动自动提醒 /「设置 → 关于 → 检查更新」 |
 
 - **无缝升级**：覆盖安装完整保留本地项目、会话历史、登录态与全部配置，无需卸载旧版。
 - **内置引擎免装环境**：macOS 与 Windows 安装包均已内置锁定兼容版 **Claude Code / Codex / Gemini CLI**，无需预装 Node.js / npm。
 - **macOS 首次打开提示**：将 `VelCode.app` 拖入「应用程序」后，若系统提示「已损坏」或「无法验证开发者」，在终端执行一次 `xattr -cr /Applications/VelCode.app` 即可正常打开（后续应用内自动更新会自动清除隔离属性）。
-- **Android 校验**（`v2.5.2` / `versionCode=13`）：`SHA-256: 190c4a779ffa0cdd4a448f704c47f277bb99983e98079d6fcc41e703c49dfcb7`
+- **Android 校验**（`v2.5.3` / `versionCode=14`）：`SHA-256: b754e1bf2833047a38a1bff51f124d39517d3498abcf8ddc732722ac61882ba9`
 - **自动更新清单**：`/releases/desktop/latest-mac.yml` · `/releases/desktop/latest.yml` · `/releases/mobile/latest.json`
 
 ---
