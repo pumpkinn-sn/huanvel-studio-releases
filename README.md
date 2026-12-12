@@ -9,8 +9,8 @@
 额度实时可视 · 双模式 `Tab` 预测 · 统一 Skills & MCP · 桌面端 + Android 远程协同
 
 [![在线下载页](https://img.shields.io/badge/在线下载页-huanvel.com%2Fdownload-e2502b?style=for-the-badge&logo=googlechrome&logoColor=white)](https://huanvel.com/download/)
-[![macOS](https://img.shields.io/badge/macOS%20桌面端-v0.1.67-18181b?style=for-the-badge&logo=apple)](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.67)
-[![Windows](https://img.shields.io/badge/Windows%20桌面端-v0.1.67-2563eb?style=for-the-badge&logo=windows)](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.67)
+[![macOS](https://img.shields.io/badge/macOS%20桌面端-v0.1.68-18181b?style=for-the-badge&logo=apple)](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.68)
+[![Windows](https://img.shields.io/badge/Windows%20桌面端-v0.1.68-2563eb?style=for-the-badge&logo=windows)](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.68)
 [![Android](https://img.shields.io/badge/Android%20手机端-v2.5.3-16a34a?style=for-the-badge&logo=android)](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/mobile-v2.5.3)
 [![Upstream](https://img.shields.io/badge/Fork%20自-pingdotgg%2Ft3code-18181b?style=for-the-badge&logo=github)](https://github.com/pingdotgg/t3code)
 [![Huanvel](https://img.shields.io/badge/官网-huanvel.com-7c3aed?style=for-the-badge)](https://huanvel.com)
@@ -25,7 +25,7 @@
 
 ## 界面实拍
 
-### 桌面端（Windows & macOS v0.1.67）
+### 桌面端（Windows & macOS v0.1.68）
 
 <table>
   <tr>
@@ -79,9 +79,9 @@
 
 | 平台 | 最新版本 | 直链下载（跳转 GitHub） | GitHub Release | 更新方式 |
 | :--- | :---: | :--- | :--- | :--- |
-| **macOS (Apple Silicon M1–M4)** | `v0.1.67` | [VelCode-0.1.67-arm64.dmg](https://huanvel.com/releases/desktop/VelCode-0.1.67-arm64.dmg)（553 MB） | [v0.1.67](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.67) | 客户端内置 SHA-512 校验差分自动更新 |
-| **macOS (Intel x64)** | `v0.1.67` | [VelCode-0.1.67-x64.dmg](https://huanvel.com/releases/desktop/VelCode-0.1.67-x64.dmg)（578 MB） | [v0.1.67](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.67) | 客户端内置 SHA-512 校验差分自动更新 |
-| **Windows 10/11 (x64)** | `v0.1.67` | [VelCode-0.1.67-x64.exe](https://huanvel.com/releases/desktop/VelCode-0.1.67-x64.exe)（480 MB） | [v0.1.67](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.67) | 客户端内置 256 KiB 合并高速差分自动更新 |
+| **macOS (Apple Silicon M1–M4)** | `v0.1.68` | [VelCode-0.1.68-arm64.dmg](https://huanvel.com/releases/desktop/VelCode-0.1.68-arm64.dmg)（572 MB） | [v0.1.68](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.68) | 客户端内置 SHA-512 校验差分自动更新 |
+| **macOS (Intel x64)** | `v0.1.68` | [VelCode-0.1.68-x64.dmg](https://huanvel.com/releases/desktop/VelCode-0.1.68-x64.dmg)（599 MB） | [v0.1.68](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.68) | 客户端内置 SHA-512 校验差分自动更新 |
+| **Windows 10/11 (x64)** | `v0.1.68` | [VelCode-0.1.68-x64.exe](https://huanvel.com/releases/desktop/VelCode-0.1.68-x64.exe)（493 MB） | [v0.1.68](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.68) | 客户端内置 256 KiB 合并高速差分自动更新 |
 | **Android (arm64-v8a)** | `v2.5.3` | [VelCode-2.5.3-android-arm64.apk](https://huanvel.com/releases/mobile/VelCode-2.5.3-android-arm64.apk)（97.3 MB） | [mobile-v2.5.3](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/mobile-v2.5.3) | 启动自动提醒 /「设置 → 关于 → 检查更新」 |
 
 - **无缝升级**：覆盖安装完整保留本地项目、会话历史、登录态与全部配置，无需卸载旧版。
