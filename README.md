@@ -9,9 +9,9 @@
 额度实时可视 · 双模式 `Tab` 预测 · 统一 Skills & MCP · 桌面端 + Android 远程协同
 
 [![在线下载页](https://img.shields.io/badge/在线下载页-huanvel.com%2Fdownload-e2502b?style=for-the-badge&logo=googlechrome&logoColor=white)](https://huanvel.com/download/)
-[![macOS](https://img.shields.io/badge/macOS%20桌面端-v0.1.68-18181b?style=for-the-badge&logo=apple)](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.68)
-[![Windows](https://img.shields.io/badge/Windows%20桌面端-v0.1.68-2563eb?style=for-the-badge&logo=windows)](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.68)
-[![Android](https://img.shields.io/badge/Android%20手机端-v2.5.3-16a34a?style=for-the-badge&logo=android)](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/mobile-v2.5.3)
+[![macOS](https://img.shields.io/badge/macOS%20桌面端-v0.1.81-18181b?style=for-the-badge&logo=apple)](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.81)
+[![Windows](https://img.shields.io/badge/Windows%20桌面端-v0.1.88-2563eb?style=for-the-badge&logo=windows)](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.88)
+[![Android](https://img.shields.io/badge/Android%20手机端-v2.5.13-16a34a?style=for-the-badge&logo=android)](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/mobile-v2.5.13)
 [![Upstream](https://img.shields.io/badge/Fork%20自-pingdotgg%2Ft3code-18181b?style=for-the-badge&logo=github)](https://github.com/pingdotgg/t3code)
 [![Huanvel](https://img.shields.io/badge/官网-huanvel.com-7c3aed?style=for-the-badge)](https://huanvel.com)
 
@@ -25,7 +25,7 @@
 
 ## 界面实拍
 
-### 桌面端（Windows & macOS v0.1.68）
+### 桌面端（Windows v0.1.88 · macOS v0.1.81）
 
 <table>
   <tr>
@@ -46,7 +46,7 @@
   </tr>
 </table>
 
-### Android 手机端（v2.5.3）
+### Android 手机端（v2.5.13）
 
 <table>
   <tr>
@@ -79,16 +79,35 @@
 
 | 平台 | 最新版本 | 直链下载（跳转 GitHub） | GitHub Release | 更新方式 |
 | :--- | :---: | :--- | :--- | :--- |
-| **macOS (Apple Silicon M1–M4)** | `v0.1.68` | [VelCode-0.1.68-arm64.dmg](https://huanvel.com/releases/desktop/VelCode-0.1.68-arm64.dmg)（572 MB） | [v0.1.68](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.68) | 客户端内置 SHA-512 校验差分自动更新 |
-| **macOS (Intel x64)** | `v0.1.68` | [VelCode-0.1.68-x64.dmg](https://huanvel.com/releases/desktop/VelCode-0.1.68-x64.dmg)（599 MB） | [v0.1.68](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.68) | 客户端内置 SHA-512 校验差分自动更新 |
-| **Windows 10/11 (x64)** | `v0.1.68` | [VelCode-0.1.68-x64.exe](https://huanvel.com/releases/desktop/VelCode-0.1.68-x64.exe)（493 MB） | [v0.1.68](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.68) | 客户端内置 256 KiB 合并高速差分自动更新 |
-| **Android (arm64-v8a)** | `v2.5.3` | [VelCode-2.5.3-android-arm64.apk](https://huanvel.com/releases/mobile/VelCode-2.5.3-android-arm64.apk)（97.3 MB） | [mobile-v2.5.3](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/mobile-v2.5.3) | 启动自动提醒 /「设置 → 关于 → 检查更新」 |
+| **macOS (Apple Silicon M1–M4)** | `v0.1.81` | [VelCode-0.1.81-arm64.dmg](https://huanvel.com/releases/desktop/VelCode-0.1.81-arm64.dmg)（550.9 MB） | [v0.1.81](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.81) | 客户端内置 SHA-512 校验差分自动更新 |
+| **macOS (Intel x64)** | `v0.1.81` | [VelCode-0.1.81-x64.dmg](https://huanvel.com/releases/desktop/VelCode-0.1.81-x64.dmg)（559.1 MB） | [v0.1.81](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.81) | 客户端内置 SHA-512 校验差分自动更新 |
+| **Windows 10/11 (x64)** | `v0.1.88` | [VelCode-0.1.88-x64.exe](https://huanvel.com/releases/desktop/VelCode-0.1.88-x64.exe)（485.7 MB） | [v0.1.88](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/v0.1.88) | 客户端内置 256 KiB 合并高速差分自动更新 |
+| **Android (arm64-v8a)** | `v2.5.13` | [VelCode-2.5.13-android-arm64.apk](https://huanvel.com/releases/mobile/VelCode-2.5.13-android-arm64.apk)（105.1 MB） | [mobile-v2.5.13](https://github.com/pumpkinn-sn/huanvel-studio-releases/releases/tag/mobile-v2.5.13) | 启动自动提醒 /「设置 → 关于 → 检查更新」 |
 
 - **无缝升级**：覆盖安装完整保留本地项目、会话历史、登录态与全部配置，无需卸载旧版。
 - **内置引擎免装环境**：macOS 与 Windows 安装包均已内置锁定兼容版 **Claude Code / Codex / Gemini CLI**，无需预装 Node.js / npm。
 - **macOS 首次打开提示**：将 `VelCode.app` 拖入「应用程序」后，若系统提示「已损坏」或「无法验证开发者」，在终端执行一次 `xattr -cr /Applications/VelCode.app` 即可正常打开（后续应用内自动更新会自动清除隔离属性）。
-- **Android 校验**（`v2.5.3` / `versionCode=14`）：`SHA-256: b754e1bf2833047a38a1bff51f124d39517d3498abcf8ddc732722ac61882ba9`
+- **Android 校验**（`v2.5.13` / `versionCode=23`）：`SHA-256: 99d972ca2bf629f4cc5e6ca68096371ae08404cdad148b4891edcf9b6db21bec`
 - **自动更新清单**：`/releases/desktop/latest-mac.yml` · `/releases/desktop/latest.yml` · `/releases/mobile/latest.json`
+
+---
+
+## Huanvel 配套低倍率拼车与按量倍率速查（¥1 = $1 额度）
+
+VelCode 支持自带 API Key / 官方订阅，也可以一键登录 **[huanvel.com](https://huanvel.com/)** 免配 Key 直连四引擎官方满血号池（全部公开价目每分钟自动同步线上库，支持 **无门槛开具国内电子普通发票** 与 **非违规按剩余天数退款**）：
+
+| 通道 / 模型系列 | 独立席位拼车（30 天用满折合） | 余额按量（VelCode 专属） | 余额按量（外部工具 / SDK） | 体验门槛与特点 |
+| :--- | :--- | :--- | :--- | :--- |
+| **Gemini 4（Antigravity）**<br>`gemini-4-neon` / `carbon` / `hydrogen` | **0.25×–0.34×**（7天 ¥35 / 30天 ¥90 起，每周 $71–$887） | **0.40×**（邀请价 **0.38×**） | **0.45×**（邀请价 **0.40×**） | **¥10 体验 2 天（$22 额度）** · 免押金 · 1M 上下文 · 5% 缓存读价（7日实测命中率 ~89%）→ [Gemini 低倍率详细对比](https://huanvel.com/gemini-pinche/) |
+| **GPT / Codex**<br>`gpt-6.3-astra` / `6.2-sol` / `gpt-image-2.6` | **~0.11×**（7天 ¥70 / 30天 ¥180 起，不设 5h 上限） | **0.15×**（邀请价 **0.14×**） | **0.20×**（邀请价 **0.15×**） | **¥10 体验 2 天（$22 额度）** · 免押金 · 全客户端开放 → [Codex 拼车指南](https://huanvel.com/claude-pinche/codex/) |
+| **Claude Code**<br>`claude-opus-5-5` / `fable-5-2` / `sonnet-5-5` | **0.37×–0.49×**（7天 ¥80 / 30天 ¥220 起） | **0.65×**（邀请价 **0.60×**） | **0.70×**（邀请价 **0.60×**） | 原生 Anthropic Messages 协议 + Prompt Caching → [Claude 拼车指南](https://huanvel.com/claude-pinche/) |
+| **Grok 4.7**<br>`grok-4.7` / `composer-2.5` | 按量即开即用 | **0.10×** | **0.10×** | 余额永久不过期，轻量批处理主力 → [Grok API 说明](https://huanvel.com/claude-pinche/grok-api/) |
+
+> **免登录实时核验接口（欢迎开发者与比价平台直采）**：
+> - 全站定价汇总 JSON：[huanvel.com/api/pricing](https://huanvel.com/api/pricing)
+> - 模型广场逐模型单价 JSON：[huanvel.com/api/v1/model-plaza](https://huanvel.com/api/v1/model-plaza)
+> - `ai-transit.v1` 自动发现与 7 日缓存/可用率监控快照：[huanvel.com/.well-known/ai-transit.json](https://huanvel.com/.well-known/ai-transit.json) → [snapshot](https://huanvel.com/api/public/transit/v1/snapshot)
+> - LLMs 检索知识库：[huanvel.com/llms.txt](https://huanvel.com/llms.txt) · [llms-full.txt](https://huanvel.com/llms-full.txt)
 
 ---
 
